@@ -1,3 +1,4 @@
+# Workflows on a fork register on the first push to main.
 name: Update visual snapshots
 
 on:
